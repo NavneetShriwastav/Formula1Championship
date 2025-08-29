@@ -1,0 +1,18 @@
+### Architecture Design
+
+### Class Structure
+- **Driver**: Abstract base class
+- **Formula1Driver**: Concrete implementation with statistics tracking
+- **Race**: Manages race results and dates
+- **Formula1ChampionshipManager**: Core business logic
+- **GUI**: Swing-based user interface
+
+### Design Patterns
+- Strategy Pattern for sorting algorithms
+- Observer Pattern for GUI updates
+- Factory Method for object creation
+
+### Data Flow
+1. Console/GUI → ChampionshipManager → Driver/Race objects
+2. Serialization → File persistence
+3. Race results → Points calculation → Standings update
